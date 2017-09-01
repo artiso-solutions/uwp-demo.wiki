@@ -1,3 +1,5 @@
+This part demonstrates the basics of adaptive UI. The result will be a view which shows all available sessions for the Whiteboard in a way it can be used on different devices from Smartphone to normal PC and Surface Hub.
+
 # Creating Project for UWP App
 
 Create new Project with name **MyWhiteboard** with project template **Windows Universal > Blank App (Universal Windows)**. Select at least **Windows 10 Creators Update** as target and minimum platform
