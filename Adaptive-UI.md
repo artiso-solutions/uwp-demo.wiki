@@ -14,35 +14,35 @@ Last step to prepare project for further development is updating Nuget Packages
 
 # Testing Adaptive UI
 
--------------------------------------
---- MainPage.xaml
+Using **GridView** and **AdaptiveTrigger**s to adapt content on screen size.
 
+Edit *MainPage.xaml* 
+
+Insert Style for **GridViewItem**
+ 
+```xml
 <Page.Resources>
-	<Style TargetType="GridViewItem">
-		<Setter Property="VerticalContentAlignment" Value="Stretch" />
-		<Setter Property="HorizontalContentAlignment" Value="Stretch" />
-	</Style>
+  <Style TargetType="GridViewItem">
+    <Setter Property="VerticalContentAlignment" Value="Stretch" />
+    <Setter Property="HorizontalContentAlignment" Value="Stretch" />
+  </Style>
 </Page.Resources>
+```
+Insert **GridView** with some rectangles
 
----
-
-<Grid.RowDefinitions>
-	<RowDefinition Height="Auto" />
-	<RowDefinition Height="*" />
-</Grid.RowDefinitions>
-
----
-
-<GridView Grid.Row="1">
-	<Rectangle x:Name="Blue1" Fill="Blue" Width="300"  Height="200" />
-	<Rectangle Fill="Red" />
-	<Rectangle Fill="Blue" />
-	<Rectangle Fill="Red" />
-	<Rectangle Fill="Blue" />
-	<Rectangle Fill="Red" />
+```xml
+<GridView>
+  <Rectangle x:Name="Blue1" Fill="Blue" Width="300"  Height="200" />
+  <Rectangle Fill="Red" />
+  <Rectangle Fill="Blue" />
+  <Rectangle Fill="Red" />
+  <Rectangle Fill="Blue" />
+  <Rectangle Fill="Red" />
 </GridView>
+```
+Testing the app shows the features of the **GridView** to adapt to the available space. Change size of window to see arrangement of rectangles.
 
----
+![Target Platform](AdaptiveUi/GridView.gif)
 
 <VisualStateManager.VisualStateGroups>
 	<VisualStateGroup x:Name="WindowStates">
