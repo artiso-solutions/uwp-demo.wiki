@@ -1,13 +1,16 @@
 # Creating Project for UWP App
 
 Create new Project with name **MyWhiteboard** with project template **Windows Universal > Blank App (Universal Windows)**. Select at least **Windows 10 Creators Update** as target and minimum platform
+
 ![Target Platform](AdaptiveUi/TargetPlatform.png)
 
+To test the development environment edit *MainPage.xaml*. Insert `<TextBlock Text="Hello UWP!" />` in Grid. Start app with debugging to see if app deployment to local machine is working.
+
+Last step to prepare project for further development is updating Nuget Packages
+
+> Update-Package Microsoft.NETCore.UniversalWindowsPlatform
+
 # Testing Adaptive UI
-
-<TextBlock Text="Hello UWP!" />
-
----> Update NuGetPackage UniversalWindowsPlatform
 
 -------------------------------------
 --- MainPage.xaml
