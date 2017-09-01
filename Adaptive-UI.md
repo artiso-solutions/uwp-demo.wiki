@@ -42,7 +42,7 @@ Insert **GridView** with some rectangles
 ```
 Testing the app shows the features of the **GridView** to adapt to the available space. Change size of window to see arrangement of rectangles.
 
-![Target Platform](AdaptiveUi/GridView.gif)
+![GridView arranging rectangles](AdaptiveUi/GridView.gif)
 
 <VisualStateManager.VisualStateGroups>
 	<VisualStateGroup x:Name="WindowStates">
