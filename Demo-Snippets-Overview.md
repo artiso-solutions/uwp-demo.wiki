@@ -2,7 +2,7 @@ This wiki contains the snippets and steps required to create your own whiteboard
 
 # Chapters
 
-* Adaptive UI
-* Page Navigation
-* Inking Basics
-* Synchronization of Inking
+* [[Adaptive UI|Adaptive-UI]]
+* [[Page Navigation|Page-Navigation]]
+* [[Inking Basics|Inking-Basics]]
+* [[Synchronization of Inking|Synchronization-of-Inking]]
