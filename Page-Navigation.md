@@ -66,7 +66,12 @@ Edit **DrawingCanvas.xaml**
       mc:Ignorable="d">
 
     <Grid Background="#FFE6E6E6">
-        <Viewbox>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="*" />
+        </Grid.RowDefinitions>
+
+        <Viewbox Grid.Row="1">
             <Grid Width="1920"
                   Height="1200"
                   Background="#FFFFFFFF">
