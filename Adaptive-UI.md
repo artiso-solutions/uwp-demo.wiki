@@ -81,8 +81,19 @@ When changing the width of the window the visual state manager changes the size 
 
 ![Visual State Manager changes size of rectangle](AdaptiveUi/VisualStateManager.gif)
 
+## Using Microsoft Blend for Visual Studio as Designer
+
+Besides the designer capabilities in Visual Studio one can use Microsoft Blend for an enhanced experience.
 
 > Open project in Microsoft Blend for Visual Studio:
 > **Context menu on project > Design in Blend...**
+
+Preview page for specific device:
+
+![Preview page for specific device](AdaptiveUi/BlendDesignerDevice.gif)
+
+View and edit specific state of visual state manager
+
+![Visual State Manager support](AdaptiveUi/BlendVisualStateManager.gif)
 
 # Show Whiteboard Sessions
