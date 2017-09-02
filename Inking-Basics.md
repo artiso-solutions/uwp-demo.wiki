@@ -33,6 +33,8 @@ Insert the toolbar directly before the *ViewBox*
 
 The app can now be used to annotate images using one of pen input, mouse or touch. Synchronization of the drawing will be added in the next part.
 
+![Working inking](AdaptiveUi/Inking.gif)
+
 ***
 
 Go on with [[Synchronization of Inking|Synchronization-of-Inking]].
