@@ -336,3 +336,8 @@ Replace main grid
 At the end of this part the app should look like this:
 
 ![Session Viewer](AdaptiveUi/SessionView.gif)
+
+
+***
+
+Go on with [[Page Navigation|Page-Navigation]].
