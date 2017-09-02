@@ -54,7 +54,7 @@ private void OnLoadedMainPage(object sender, RoutedEventArgs e)
 
 Edit **DrawingCanvas.xaml**
 
-```csharp
+```xml
 <Page x:Class="MyWhiteboard.DrawingCanvas"
       xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
       xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
