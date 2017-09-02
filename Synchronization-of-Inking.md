@@ -1,10 +1,16 @@
-Install required Nuget packages
+In this part synchronization of the drawing is added. We will use SignalR for communication. AS the synchronization requires some code we will use predefined files. The basic idea is to subscribe to events for adding and removing strokes on the ink canvas and to send these events via SignalR to all other active clients.
+
+# Add stroke synchronization handler
+
+Install required NuGet packages
 
 > Install-Package Microsoft.AspNet.SignalR.Client
 >
 > Install-Package protobuf-portable-net
 
 Include all files from folder [Stroke](https://github.com/artiso-solutions/uwp-demo/tree/master/MyWhiteboard/Stroke) in project.
+
+# Connect stroke synchronization
 
 Edit **DrawingCanvas.xaml.cs**
 
