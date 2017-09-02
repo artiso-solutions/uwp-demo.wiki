@@ -2,7 +2,7 @@ This part demonstrates the basics of adaptive UI. The result will be a view whic
 
 # Creating Project for UWP App
 
-Create new Project with name **MyWhiteboard** with project template **Windows Universal > Blank App (Universal Windows)**. Select at least **Windows 10 Creators Update** as target and minimum platform
+Create new Project with name **MyWhiteboard** with project template **Windows Universal > Blank App (Universal Windows)**. Select at least **Windows 10 Creators Update** as target and minimum platform version.
 
 ![Target Platform](AdaptiveUi/TargetPlatform.png)
 
@@ -14,7 +14,9 @@ Last step to prepare project for further development is updating Nuget Packages
 
 # Testing Adaptive UI
 
-Using **GridView** and **AdaptiveTrigger**s to adapt content on screen size.
+This part shows some first ways of adaptive UI. The usage of good fitting controls is a jump start. We will use the **GridView** as this already supports responsive design in the way it uses the available space to arrange the content in the best way. The second step is to use visual states to go one step further and adapt the visual appearance of content based on the window size.
+
+## Using grid view for responsiveness
 
 Edit *MainPage.xaml* 
 
@@ -44,6 +46,13 @@ Testing the app shows the features of the **GridView** to adapt to the available
 
 ![GridView arranging rectangles](AdaptiveUi/GridView.gif)
 
+## Adding visual states to adapt size of rectangles based on window with
+
+Edit **MainPage.xaml**
+
+Add *VisualStateManager* as last child of main *Grid*.
+
+```xml
 <VisualStateManager.VisualStateGroups>
 	<VisualStateGroup x:Name="WindowStates">
 		<VisualState x:Name="WideState">
@@ -66,7 +75,14 @@ Testing the app shows the features of the **GridView** to adapt to the available
 		</VisualState>
 	</VisualStateGroup>
 </VisualStateManager.VisualStateGroups>
+```
 
---- show in Blend
+When changing the width of the window the visual state manager changes the size of the rectangle if width of page is less than 800px.
+
+![Visual State Manager changes size of rectangle](AdaptiveUi/VisualStateManager.gif)
+
+
+> Open project in Microsoft Blend for Visual Studio:
+> **Context menu on project > Design in Blend...**
 
 # Show Whiteboard Sessions
