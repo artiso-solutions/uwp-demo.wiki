@@ -332,3 +332,7 @@ Replace main grid
     </VisualStateManager.VisualStateGroups>
 </Grid>
 ```
+
+At the end of this part the app should look like this:
+
+![Session Viewer](AdaptiveUi/SessionView.gif)
