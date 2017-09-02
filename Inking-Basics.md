@@ -31,6 +31,8 @@ Insert the toolbar directly before the *ViewBox*
                     TargetInkCanvas="{Binding ElementName=InkCanvas}" />
 ```
 
+The app can now be used to annotate images using one of pen input, mouse or touch. Synchronization of the drawing will be added in the next part.
+
 ***
 
 Go on with [[Synchronization of Inking|Synchronization-of-Inking]].
