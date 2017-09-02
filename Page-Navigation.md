@@ -52,6 +52,32 @@ private void OnLoadedMainPage(object sender, RoutedEventArgs e)
 }
 ```
 
+Edit **DrawingCanvas.xaml**
+
+```csharp
+<Page x:Class="MyWhiteboard.DrawingCanvas"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+      d:DesignHeight="300"
+      d:DesignWidth="400"
+      Loaded="OnLoadedMainPage"
+      mc:Ignorable="d">
+
+    <Grid Background="#FFE6E6E6">
+        <Viewbox>
+            <Grid Width="1920"
+                  Height="1200"
+                  Background="#FFFFFFFF">
+                <Image x:Name="BackImage"
+                       Stretch="Uniform" />
+            </Grid>
+        </Viewbox>
+    </Grid>
+</Page>
+```
+
 Edit **MainPage.xaml** adding event handler for *ItemClick*
 
 ```xml
@@ -73,3 +99,8 @@ private void GridViewOnItemClick(object sender, ItemClickEventArgs e)
     Frame.Navigate(typeof(DrawingCanvas), backgroundImageDescription.ImageUri);
 }
 ```
+
+
+***
+
+Go on with [[Inking Basics|Inking-Basics]].
