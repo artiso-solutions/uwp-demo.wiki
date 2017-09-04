@@ -111,7 +111,7 @@ public class Consts
 }
 ```
 
-You have to replace the `<your-service-url>` with an existing service url.
+You have to replace the `<your-service-url>` with an existing service url where you have deployed the service from this project. The source code of the service can be found here: https://github.com/artiso-solutions/uwp-demo/tree/master/MyWhiteboard.Service
 
 Install Nuget Package: 
 
